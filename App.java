@@ -1,20 +1,11 @@
-import java.util.Scanner;
-
-public class App {
+public class EvenOdd {
     public static void main(String[] args) {
+        int num = 15;
 
-        try (Scanner sc = new Scanner(System.in)) {
-
-            System.out.print("Enter number of elements: ");
-            int n = sc.nextInt();
-
-            int sum = 0;
-            System.out.println("Enter the elements:");
-            for (int i = 0; i < n; i++) {
-                sum += sc.nextInt();
-            }
-
-            System.out.println("Sum of elements = " + sum);
+        if(num % 2 == 0) {
+            System.out.println(num + " is Even");
+        } else {
+            System.out.println(num + " is Odd");
         }
     }
 }
